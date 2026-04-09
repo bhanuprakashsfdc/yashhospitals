@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Yash Hospitals | The Digital Sanctuary</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;family=Inter:wght@300..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-variant": "#aeedf9",
+                    "primary": "#006875",
+                    "primary-fixed-dim": "#5bd7ec",
+                    "on-error-container": "#93000a",
+                    "on-primary": "#ffffff",
+                    "primary-container": "#0da8bc",
+                    "surface-dim": "#a6e4f0",
+                    "secondary-container": "#aeedf9",
+                    "tertiary-fixed": "#ffdad8",
+                    "on-surface": "#001f24",
+                    "tertiary-container": "#ff6666",
+                    "on-primary-fixed-variant": "#004e59",
+                    "surface-bright": "#edfcff",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-fixed-dim": "#92d1dc",
+                    "surface-container-highest": "#aeedf9",
+                    "surface-container-high": "#b4f3fe",
+                    "secondary-fixed": "#aeedf9",
+                    "tertiary": "#b5242e",
+                    "on-tertiary": "#ffffff",
+                    "inverse-surface": "#00363d",
+                    "inverse-primary": "#5bd7ec",
+                    "surface-container": "#c7f6ff",
+                    "on-surface-variant": "#3d494b",
+                    "surface": "#edfcff",
+                    "on-tertiary-fixed-variant": "#920219",
+                    "error-container": "#ffdad6",
+                    "tertiary-fixed-dim": "#ffb3af",
+                    "on-tertiary-fixed": "#410006",
+                    "inverse-on-surface": "#d1f7ff",
+                    "on-secondary": "#ffffff",
+                    "surface-container-low": "#dbf9ff",
+                    "on-tertiary-container": "#69000f",
+                    "on-primary-fixed": "#001f24",
+                    "on-primary-container": "#00373e",
+                    "on-secondary-fixed": "#001f24",
+                    "outline-variant": "#bcc9cc",
+                    "on-background": "#001f24",
+                    "on-secondary-fixed-variant": "#004f58",
+                    "surface-tint": "#006875",
+                    "outline": "#6d797c",
+                    "on-secondary-container": "#2c6d77",
+                    "background": "#edfcff",
+                    "on-error": "#ffffff",
+                    "secondary": "#256771",
+                    "error": "#ba1a1a",
+                    "primary-fixed": "#9eefff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            border-top: 1px solid rgba(255, 255, 255, 0.5);
+        }
+        .clinical-glow {
+            background: linear-gradient(135deg, #006875 0%, #0DA8BC 100%);
+        }
+        .text-glow {
+            text-shadow: 0 0 20px rgba(13, 168, 188, 0.3);
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-background font-body text-on-surface antialiased">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 rounded-b-2xl bg-white/70 backdrop-blur-xl border-b border-white/20 shadow-[0_4px_20px_rgba(0,104,117,0.04)] transition-all duration-300 ease-in-out">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-8 py-4">
+<div class="flex items-center gap-2">
+<span class="text-2xl font-extrabold tracking-tighter text-cyan-800">Yash Hospitals</span>
+</div>
+<div class="hidden md:flex items-center space-x-8 font-headline tracking-tight font-semibold">
+<a class="text-slate-600 hover:text-cyan-500 transition-colors" href="#">Specialties</a>
+<a class="text-slate-600 hover:text-cyan-500 transition-colors" href="#">Services</a>
+<a class="text-slate-600 hover:text-cyan-500 transition-colors" href="#">Technology</a>
+<a class="text-slate-600 hover:text-cyan-500 transition-colors" href="#">About Us</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-slate-600">notifications</button>
+<button class="clinical-glow text-on-primary px-6 py-2.5 rounded-full font-headline font-bold text-sm shadow-[0_10px_20px_-5px_rgba(13,168,188,0.4)] transition-transform hover:scale-105 active:scale-95">
+                    Book Appointment
+                </button>
+</div>
+</div>
+</nav>
+<main>
+<!-- HERO SECTION -->
+<section class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
+<!-- Animated Background Elements -->
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_-20%,#c7f6ff_0%,#edfcff_60%)] -z-10"></div>
+<div class="absolute top-1/4 -left-20 w-96 h-96 bg-primary/10 rounded-full blur-[120px]"></div>
+<div class="absolute bottom-1/4 -right-20 w-96 h-96 bg-primary-container/10 rounded-full blur-[120px]"></div>
+<div class="max-w-7xl mx-auto px-8 w-full grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="space-y-8">
+<span class="text-tertiary font-headline font-bold tracking-[0.2em] text-xs uppercase">The Digital Sanctuary</span>
+<h1 class="font-headline font-extrabold text-6xl lg:text-8xl tracking-tight text-on-surface leading-[0.9]">
+                        Your Health, <br/>
+<span class="text-primary">Our Priority</span>
+</h1>
+<p class="text-xl text-on-surface-variant max-w-lg leading-relaxed">
+                        Compassionate care with advanced medical excellence. Experience healthcare reimagined in our premium wellness environment.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="clinical-glow text-on-primary px-8 py-4 rounded-full font-headline font-bold text-lg shadow-xl hover:translate-y-[-2px] transition-all">
+                            Book Appointment
+                        </button>
+<button class="bg-surface-container-low text-primary px-8 py-4 rounded-full font-headline font-bold text-lg hover:bg-surface-container transition-all">
+                            Explore Services
+                        </button>
+</div>
+</div>
+<!-- Floating Glass Cards Design -->
+<div class="relative h-[600px] hidden lg:block">
+<div class="absolute top-10 right-0 w-80 p-6 glass-card rounded-[2rem] shadow-2xl z-10 hover:translate-y-[-10px] transition-transform duration-500">
+<div class="flex items-center gap-4 mb-4">
+<div class="w-12 h-12 rounded-2xl clinical-glow flex items-center justify-center text-white">
+<span class="material-symbols-outlined" data-icon="clinical_notes">clinical_notes</span>
+</div>
+<div>
+<h3 class="font-headline font-bold text-on-surface">Digital Health</h3>
+<p class="text-xs text-on-surface-variant">Instant access to records</p>
+</div>
+</div>
+<div class="h-2 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full w-[85%] clinical-glow"></div>
+</div>
+</div>
+<div class="absolute bottom-10 left-0 w-96 p-8 glass-card rounded-[3rem] shadow-2xl z-20 hover:translate-y-[-10px] transition-transform duration-500 delay-75">
+<div class="flex items-center gap-4 mb-6">
+<img alt="Doctor Profile" class="w-16 h-16 rounded-full object-cover border-2 border-primary" data-alt="close-up portrait of a professional smiling female doctor in a white coat and stethoscope with clinical background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKq6zUABTOpfJBO9-ZrNfCvz417Ate8HporhSHOLXjB3FOWRLPdE7SubbY13wUnE9eLNUHDcDg5M09dyvcxK7L1MJEqzhnx8w_eDK5V4AhjgUfR-7I8Z6sVKOKjbZtehR5gFfWU_vly2R9S2ZkuhUTzrpxvG-3ZVleBPsrmmtsxJFWqsWAeggA0c5OYqTJdrAg5xl6-eR9mE-3sKD_HNoLCVckpduh8XyBUaKzTg8OpRWIcirLYXrK_yd7vdHpTai8La427xTFpv9K"/>
+<div>
+<h3 class="font-headline font-bold text-lg text-on-surface">Dr. V. Raj Yashwanth</h3>
+<p class="text-sm text-primary font-medium">Chief Ophthalmologist</p>
+</div>
+</div>
+<div class="flex justify-between items-center bg-surface-container-low p-4 rounded-2xl">
+<span class="text-sm font-semibold">Availability</span>
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-xs font-bold">Now Active</span>
+</div>
+</div>
+<img alt="Hospital Interior" class="absolute inset-0 w-full h-full object-cover rounded-[4rem] opacity-20 -z-10" data-alt="Comprehensive overview of Yash Hospitals medical services and expert staff" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3IwLWULO2mxrSpaMT5xONRJWmvXy33asFwRbpgDCQEKQr9oPFC6DHbQfBg9JQlL0Rs502IYv5IJ744iG6ecbJZskJ5KzvDYxC5oCA6cf6RnyKCCYtlY4naWxmP18PxeWyq3_RUMwTMGFXJwf_CFSxWcECaoIiSfuO_UFghhyQ9v6Wll87A1plQ2kFd-Gp18huzET9mDOuNCYoxZ_5-EZVDBOzNpKMS2vqcoa2GLZlYzslDRqNf6l6GjQ1hecWRq1MGV81KgWO8HtC"/>
+</div>
+</div>
+</section>
+<!-- SERVICES GRID -->
+<section class="py-24 bg-surface-container-low/30 relative">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div class="max-w-2xl">
+<span class="text-tertiary font-headline font-bold tracking-widest text-xs uppercase mb-4 block">Our Specialties</span>
+<h2 class="font-headline font-extrabold text-5xl text-on-surface tracking-tight">World-Class Healthcare <span class="text-primary">At Your Service</span></h2>
+</div>
+<p class="text-on-surface-variant text-lg md:max-w-xs">Precision medicine meets luxury care in our specialized departments.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Service Cards -->
+<div class="glass-card p-8 rounded-[2.5rem] shadow-sm hover:shadow-xl hover:translate-y-[-8px] transition-all duration-300 group">
+<div class="w-14 h-14 rounded-2xl bg-surface-container-high flex items-center justify-center text-primary mb-6 group-hover:clinical-glow group-hover:text-white transition-all">
+<span class="material-symbols-outlined" data-icon="visibility">visibility</span>
+</div>
+<h3 class="font-headline font-bold text-xl mb-3">Ophthalmology</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">Expert eye care using advanced diagnostic and surgical technologies.</p>
+<a class="text-primary font-bold text-sm flex items-center gap-2 group-hover:gap-4 transition-all" href="#">Learn More <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+<div class="glass-card p-8 rounded-[2.5rem] shadow-sm hover:shadow-xl hover:translate-y-[-8px] transition-all duration-300 group">
+<div class="w-14 h-14 rounded-2xl bg-surface-container-high flex items-center justify-center text-primary mb-6 group-hover:clinical-glow group-hover:text-white transition-all">
+<span class="material-symbols-outlined" data-icon="medical_services">medical_services</span>
+</div>
+<h3 class="font-headline font-bold text-xl mb-3">General Medicine</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">Comprehensive diagnostic and primary healthcare for all age groups.</p>
+<a class="text-primary font-bold text-sm flex items-center gap-2 group-hover:gap-4 transition-all" href="#">Learn More <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+<div class="glass-card p-8 rounded-[2.5rem] shadow-sm hover:shadow-xl hover:translate-y-[-8px] transition-all duration-300 group">
+<div class="w-14 h-14 rounded-2xl bg-surface-container-high flex items-center justify-center text-primary mb-6 group-hover:clinical-glow group-hover:text-white transition-all">
+<span class="material-symbols-outlined" data-icon="child_care">child_care</span>
+</div>
+<h3 class="font-headline font-bold text-xl mb-3">Paediatrics</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">Dedicated pediatric care ensuring the healthy growth of your little ones.</p>
+<a class="text-primary font-bold text-sm flex items-center gap-2 group-hover:gap-4 transition-all" href="#">Learn More <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+<div class="glass-card p-8 rounded-[2.5rem] shadow-sm hover:shadow-xl hover:translate-y-[-8px] transition-all duration-300 group">
+<div class="w-14 h-14 rounded-2xl bg-surface-container-high flex items-center justify-center text-primary mb-6 group-hover:clinical-glow group-hover:text-white transition-all">
+<span class="material-symbols-outlined" data-icon="female">female</span>
+</div>
+<h3 class="font-headline font-bold text-xl mb-3">Obstetrics &amp; Gynaecology</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">Holistic care for women's health through every stage of life.</p>
+<a class="text-primary font-bold text-sm flex items-center gap-2 group-hover:gap-4 transition-all" href="#">Learn More <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+<div class="glass-card p-8 rounded-[2.5rem] shadow-sm hover:shadow-xl hover:translate-y-[-8px] transition-all duration-300 group">
+<div class="w-14 h-14 rounded-2xl bg-surface-container-high flex items-center justify-center text-primary mb-6 group-hover:clinical-glow group-hover:text-white transition-all">
+<span class="material-symbols-outlined" data-icon="baby_changing_station">baby_changing_station</span>
+</div>
+<h3 class="font-headline font-bold text-xl mb-3">Fertility Clinic</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">Advanced reproductive medicine and support for growing families.</p>
+<a class="text-primary font-bold text-sm flex items-center gap-2 group-hover:gap-4 transition-all" href="#">Learn More <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+<div class="glass-card p-8 rounded-[2.5rem] shadow-sm hover:shadow-xl hover:translate-y-[-8px] transition-all duration-300 group">
+<div class="w-14 h-14 rounded-2xl bg-surface-container-high flex items-center justify-center text-primary mb-6 group-hover:clinical-glow group-hover:text-white transition-all">
+<span class="material-symbols-outlined" data-icon="face_retouching_natural">face_retouching_natural</span>
+</div>
+<h3 class="font-headline font-bold text-xl mb-3">Dermatology</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">Advanced skin diagnostics and cosmetic dermatology treatments.</p>
+<a class="text-primary font-bold text-sm flex items-center gap-2 group-hover:gap-4 transition-all" href="#">Learn More <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+<div class="glass-card p-8 rounded-[2.5rem] shadow-sm hover:shadow-xl hover:translate-y-[-8px] transition-all duration-300 group">
+<div class="w-14 h-14 rounded-2xl bg-surface-container-high flex items-center justify-center text-primary mb-6 group-hover:clinical-glow group-hover:text-white transition-all">
+<span class="material-symbols-outlined" data-icon="dentistry">dentistry</span>
+</div>
+<h3 class="font-headline font-bold text-xl mb-3">Dentistry</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">Comprehensive dental care from preventive to surgical procedures.</p>
+<a class="text-primary font-bold text-sm flex items-center gap-2 group-hover:gap-4 transition-all" href="#">Learn More <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+<div class="glass-card p-8 rounded-[2.5rem] shadow-sm hover:shadow-xl hover:translate-y-[-8px] transition-all duration-300 group">
+<div class="w-14 h-14 rounded-2xl bg-surface-container-high flex items-center justify-center text-primary mb-6 group-hover:clinical-glow group-hover:text-white transition-all">
+<span class="material-symbols-outlined" data-icon="monitor_heart">monitor_heart</span>
+</div>
+<h3 class="font-headline font-bold text-xl mb-3">Fetal Medicine</h3>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-6">High-precision diagnostics for maternal and fetal well-being.</p>
+<a class="text-primary font-bold text-sm flex items-center gap-2 group-hover:gap-4 transition-all" href="#">Learn More <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- ABOUT / TRUST SECTION -->
+<section class="py-24 overflow-hidden">
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<div class="relative group">
+<div class="absolute -inset-4 bg-primary/20 blur-2xl rounded-[4rem] group-hover:bg-primary/30 transition-all"></div>
+<img alt="Hospital Excellence" class="relative rounded-[4rem] w-full h-[600px] object-cover shadow-2xl" data-alt="professional side view of a modern hospital building with floor to ceiling windows and landscaped gardens at twilight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCof2XzDkoICXnDfm_diEPkOzOoYjn7gj5dsMsa_8OY_m3xWxzFCvo7yPBNdmqk9bGR-V0aLKdU8IrjTo5NHuGfLTXcHs5xTsryhjJ2IpVj4ExwbRKdSjOVTk8l-vEqW75DgV_3HfAIxqAq-CTe0w7mXtf0cWMk5AQkhcXVjZVu370lMwCdxkxUkmSDUDMl8Eji8FNlvaDuihD6B1joSsAfJeL5IaELHtbQPhMXUDpvTMPgqRks-VPmpTgumcGZ-f20euWmKfqgyoxM"/>
+<div class="absolute bottom-12 -right-8 glass-card p-8 rounded-3xl shadow-2xl border border-white/20">
+<div class="grid grid-cols-2 gap-8">
+<div class="text-center">
+<div class="text-4xl font-extrabold text-primary font-headline">15+</div>
+<div class="text-xs text-on-surface-variant uppercase tracking-tighter">Years of Experience</div>
+</div>
+<div class="text-center">
+<div class="text-4xl font-extrabold text-primary font-headline">50k+</div>
+<div class="text-xs text-on-surface-variant uppercase tracking-tighter">Patients Treated</div>
+</div>
+</div>
+</div>
+</div>
+<div class="space-y-10">
+<div>
+<span class="text-tertiary font-headline font-bold tracking-widest text-xs uppercase mb-4 block">About Yash Hospitals</span>
+<h2 class="font-headline font-extrabold text-5xl text-on-surface tracking-tight mb-6">Crafting a Legacy of <span class="text-primary">Clinical Excellence</span></h2>
+<p class="text-on-surface-variant text-lg leading-relaxed">
+                            Yash Hospitals stands as a beacon of advanced healthcare, combining state-of-the-art technology with deep-rooted compassion. Our mission is to provide personalized care that prioritizes your comfort and recovery.
+                        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="bg-surface-container-low p-8 rounded-[2.5rem]">
+<h4 class="font-headline font-bold text-xl text-primary mb-4">Our Mission</h4>
+<p class="text-sm text-on-surface-variant leading-relaxed">To integrate cutting-edge medical science with humane care to improve the quality of life for our community.</p>
+</div>
+<div class="bg-surface-container-low p-8 rounded-[2.5rem]">
+<h4 class="font-headline font-bold text-xl text-primary mb-4">Our Vision</h4>
+<p class="text-sm text-on-surface-variant leading-relaxed">To be the global leader in patient-centric healthcare excellence and innovative medical research.</p>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex -space-x-4">
+<img class="w-14 h-14 rounded-full border-4 border-white" data-alt="portrait of smiling male doctor in glasses and scrubs" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLHet26kMYUatID06Cu-xWfEUte2ls7fz9e_Ouwbnk59zBE5-3Is4JgpAl5hT08NrHkB8hC9BjgvvAE1pXK-v4SG4fpFhwSS8lR5-poF0ERpStqI2-J8mQyNfCs1qxOLBHz30X7E4dkZUhrVl4ekioBCDCWXcDCJuubKeEe9pW_P6ds-HilKZW-_VrelttETJgZg-bqPKczNpdNyimM0NA35v-NHSsHd0CoR-TOdMWUsm6hjtpCFj67geRGk1EPN2__F8pFGj1HFyL"/>
+<img class="w-14 h-14 rounded-full border-4 border-white" data-alt="portrait of young professional female doctor in white coat" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfF8_PUOlvhEJD9cZpAcMRs0b7Mhb4E3ko7LKwiy12ypvGuNanWxeFR5hYrthx4ntJWrut6K6_IWVIMpU2h4rJY9fUBHxVzK8mWtOgGn06lUsipICBgxhEV8Bunh_N8mlEMYusN_tXp0vA62lTwXmTI_Z4cb6bksUjbd0QP32AAy0QKe2FjcattYUF5SkYlbR-a9KbYNMY7l8EDEUTtYqB36hZwNjE725b1ei0HG1iYsgdOQpeKasLx2JxkKvXtgPD4gtl43cyepeC"/>
+<img class="w-14 h-14 rounded-full border-4 border-white" data-alt="close up of confident middle aged male doctor" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDDJFXfk1UsVbX1u3AhobHGX3ctYhNpgGsoirzuWhysMcZiSl_53le-bss244gM2PFie41gxj1-UgGXGbMkgvpwxibZGRX2WO9KAgQrLdZF20x4VM8MIqh52BwRPBx9Xi8Tcw75WwvbEGYjywhwP0z8T_DMT7VMyVuS7-8Ps-yM5mV2DnZ9nfBw6RJqcAnMCVDKWl_ow_EmV6soBLvwotBULydN0U6btxJ-OYwTb864DIcQmih7nioryhzLYIVwxjYJX0su-HDE8Tt"/>
+</div>
+<div>
+<p class="text-lg font-bold">25+ Expert Doctors</p>
+<p class="text-sm text-on-surface-variant">Ready to help you anytime</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- DOCTORS CAROUSEL -->
+<section class="py-24 bg-surface relative">
+<div class="max-w-7xl mx-auto px-8">
+<div class="text-center mb-16">
+<span class="text-tertiary font-headline font-bold tracking-widest text-xs uppercase mb-4 block">Meet Our Experts</span>
+<h2 class="font-headline font-extrabold text-5xl text-on-surface tracking-tight">Renowned Specialists</h2>
+</div>
+<div class="flex overflow-x-auto gap-8 pb-12 hide-scrollbar snap-x">
+<!-- Doctor Card 1 -->
+<div class="min-w-[320px] snap-center glass-card p-6 rounded-[3rem] group">
+<div class="relative overflow-hidden rounded-[2.5rem] mb-6 aspect-[4/5]">
+<img alt="Dr. V. Raj Yashwanth" class="w-full h-full object-cover object-left group-hover:scale-110 transition-transform duration-700" data-alt="portrait of a distinguished senior male doctor with warm gaze in clinic setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5ISmHbxS7kDI9AUhrmWoYDqogqwR7cCPMpM5pYN50BhuMJFc6zyJMsA3dCzgxGKTma_y-cJ27mGjpbT_Bye6NStr9CPfNPGQ_xF3lDKApuqLgG9r-JH_dxksTd6yTVwrhMRbkzP8ei1dUt9L3KVRrlhfQZSqin2tznR4KPDmbxii9BzhLiIkVnVPtJ88IEjtBGq-ZQkgOX9eSfVOYI29qCn6ixbdf6qbXpZOY9Jted52xf1E7hBfohKkjOZXKsMOmuSD4verI1b4F"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-8">
+<span class="text-white text-sm font-bold">Specialization: Retina &amp; Cataract</span>
+</div>
+</div>
+<h3 class="font-headline font-bold text-2xl text-on-surface">Dr. V. Raj Yashwanth</h3>
+<p class="text-primary font-semibold mb-4">Chief Ophthalmologist</p>
+<div class="flex gap-2">
+<span class="bg-surface-container text-primary-container px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">MBBS</span>
+<span class="bg-surface-container text-primary-container px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">MS (Ophthal)</span>
+</div>
+</div>
+<!-- Doctor Card 2 -->
+<div class="min-w-[320px] snap-center glass-card p-6 rounded-[3rem] group">
+<div class="relative overflow-hidden rounded-[2.5rem] mb-6 aspect-[4/5]">
+<img alt="Dr. G. Ramya" class="w-full h-full object-cover object-right group-hover:scale-110 transition-transform duration-700" data-alt="confident professional female doctor standing in hallway with soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBTBSoAF7c3UfbMyIPGXlVBHCV4nVzoNG_JQ2Csgz1dY-KoelF3UFwke8ngL3xjop-EvjPHV4JQabhwO_2oY5_bsjWaklYAxMQUC7Cq-8alCmxvGTvNr4Li5hFzCuKNP-IETrzXqDNdI5wAqOhDAoI7vAeEMz_p4Jt2fnEHbu7ZjtnH5rASC8DHW7iP1bO59F9HUNhfUxP_nm9ySrBcQcbmbucAUwUSKWU3BrX5kCNUX1_fC1UOc1SOcbQ0KixEy4hEm75sTpvZ4330"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-8">
+<span class="text-white text-sm font-bold">Specialization: Obstetrics</span>
+</div>
+</div>
+<h3 class="font-headline font-bold text-2xl text-on-surface">Dr. G. Ramya</h3>
+<p class="text-primary font-semibold mb-4">Gynaecologist</p>
+<div class="flex gap-2">
+<span class="bg-surface-container text-primary-container px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">MBBS</span>
+<span class="bg-surface-container text-primary-container px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">DGO</span>
+</div>
+</div>
+<!-- Doctor Card 3 -->
+<div class="min-w-[320px] snap-center glass-card p-6 rounded-[3rem] group">
+<div class="relative overflow-hidden rounded-[2.5rem] mb-6 aspect-[4/5]">
+<img alt="Dr. Ankita Rachuri" class="w-full h-full object-cover object-center group-hover:scale-110 transition-transform duration-700" data-alt="friendly female doctor in contemporary medical office setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_FWhoTw3iJrTTZMKkcCLDR4iRc_KYmJkh5Te54ZEOI6itJmZf1AONpqypkJX9GuNdg3LuTWAMTGcVVvxsEqEL92Pd0-xxsFfcE-ZCG6OjwK0imtCo4G7SXY5NchZ-1ppopyevrSgmHxFqChdzbbdq6ihG2kwISUnxFfC-AgI3S-4pUl3utckdys2HGTG97axyJjNPNU8V3WMpbHofb_ddn4kOroSEaw08bXGkpWnhRY97Z3RkoSlJ32REIB0Zy9aTv87UP_XzAGq3"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-8">
+<span class="text-white text-sm font-bold">Specialization: Pediatrics</span>
+</div>
+</div>
+<h3 class="font-headline font-bold text-2xl text-on-surface">Dr. Ankita Rachuri</h3>
+<p class="text-primary font-semibold mb-4">Paediatrician</p>
+<div class="flex gap-2">
+<span class="bg-surface-container text-primary-container px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">MBBS</span>
+<span class="bg-surface-container text-primary-container px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">MD</span>
+</div>
+</div>
+<!-- Doctor Card 4 -->
+<div class="min-w-[320px] snap-center glass-card p-6 rounded-[3rem] group">
+<div class="relative overflow-hidden rounded-[2.5rem] mb-6 aspect-[4/5]">
+<img alt="Dr. B. Sobha Rani" class="w-full h-full object-cover object-bottom group-hover:scale-110 transition-transform duration-700" data-alt="experienced female physician with gentle expression professional attire" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwZxFvINNTTLR_bUFvgoH5BhGYjPC3b0hnjchu8NMCVGI9Z8rs9azkCouKFcbLnpBL4kLXdyZex4qKIhCrT_7t8Ih0PRNmUHde3s1xmJJc829XsD_CW0SqXSELgHPuoaLsnD33hRpRRJl8TmdUAgQiziX5Wfj5g-XojruwXO6y0yFgyYealwt53r1JhgY-oxJF4RuHpRtD2l-i9vij3L87iZpjdt7JOyusFGZoQX-EGl7CvyXQm099VOOKwZmDvCzoL5IpFOHYjJ8D"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-8">
+<span class="text-white text-sm font-bold">Specialization: Surgery</span>
+</div>
+</div>
+<h3 class="font-headline font-bold text-2xl text-on-surface">Dr. B. Sobha Rani</h3>
+<p class="text-primary font-semibold mb-4">Surgeon</p>
+<div class="flex gap-2">
+<span class="bg-surface-container text-primary-container px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">MBBS</span>
+<span class="bg-surface-container text-primary-container px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">MS</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ACHIEVEMENTS TIMELINE -->
+<section class="py-24 bg-on-surface text-surface relative overflow-hidden">
+<div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10"></div>
+<div class="max-w-7xl mx-auto px-8 relative z-10">
+<div class="mb-20 text-center">
+<span class="text-primary-fixed-dim font-headline font-bold tracking-widest text-xs uppercase mb-4 block">Our Milestones</span>
+<h2 class="font-headline font-extrabold text-5xl text-white tracking-tight">A Journey of Excellence</h2>
+</div>
+<div class="relative">
+<div class="absolute left-1/2 -translate-x-1/2 top-0 bottom-0 w-px bg-white/20 hidden md:block"></div>
+<div class="space-y-20">
+<div class="flex flex-col md:flex-row items-center gap-10">
+<div class="flex-1 text-right hidden md:block">
+<h3 class="font-headline font-bold text-3xl mb-4">Icon in Ophthalmology</h3>
+<p class="text-white/60">Awarded for revolutionary advancements in cataract and retina surgery procedures.</p>
+</div>
+<div class="w-16 h-16 rounded-full clinical-glow border-8 border-on-surface flex items-center justify-center relative z-20 shrink-0">
+<span class="material-symbols-outlined text-white">workspace_premium</span>
+</div>
+<div class="flex-1 md:hidden">
+<h3 class="font-headline font-bold text-3xl mb-4">Icon in Ophthalmology</h3>
+<p class="text-white/60">Awarded for revolutionary advancements in cataract and retina surgery procedures.</p>
+</div>
+<div class="flex-1">
+<img alt="Award 1" class="rounded-3xl w-full h-48 object-cover opacity-50 hover:opacity-100 transition-all" data-alt="professional medical award trophy made of glass on a dark presentation stage" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBV9BNgGVwbwQ-najlzI9KAJjxiAWlOIJq7wt4PVYk1N6NwSxf_R1WxudnlE_62nkcHs1e7WBXebTWyvi-PHEyFjwszo9BcCcA3Ex3Sqw05Opn0Y9MFXExWcohHQAciX5xiBYuDbsw5SbI3_zoznxle2_LmAubg2ZbhjkwKzUaGmfxRPl-9ha7rXDqDnVLtsg8j695FKwJlwWVAGFyy6r-XLVSZsLFdgp9ruVOidFACcprpJZvTI60EF6qtflusdJURwzXBDlpLRYN8"/>
+</div>
+</div>
+<div class="flex flex-col md:flex-row-reverse items-center gap-10">
+<div class="flex-1 text-left hidden md:block">
+<h3 class="font-headline font-bold text-3xl mb-4">Healthcare Excellence Award</h3>
+<p class="text-white/60">Recognized as the best multispecialty hospital for patient safety and comfort standards.</p>
+</div>
+<div class="w-16 h-16 rounded-full bg-primary-container border-8 border-on-surface flex items-center justify-center relative z-20 shrink-0">
+<span class="material-symbols-outlined text-white">verified_user</span>
+</div>
+<div class="flex-1 md:hidden">
+<h3 class="font-headline font-bold text-3xl mb-4">Healthcare Excellence Award</h3>
+<p class="text-white/60">Recognized as the best multispecialty hospital for patient safety and comfort standards.</p>
+</div>
+<div class="flex-1">
+<img alt="Award 2" class="rounded-3xl w-full h-48 object-cover opacity-50 hover:opacity-100 transition-all" data-alt="macro view of a medical excellence certificate with gold seal in a clean office environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcDWDmditO5wCkdWQR8fAiw3V1eMF0boNey-ZWaXCetbd8NgvU72sYPHn2NxFkhMu0DASC0WM3XLmtLGvB0yWFHVsbOhKLzIB6BIbE3RmE3UwstltP6SxnhpYpf5AooBNZy0Jp26z5DqeKIwqPu-EWkHSMyNp1Y8fJWIAJcuxjHxQvTu081QtBp79F9QXyVOehZKwpc89IjjndjtMNtQyF2YgMONKXSsyL8XW1tGnmTiu63kH0SS49C9I_4OsTB0fVp463T8a9K8As"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- TESTIMONIALS MARQUEE -->
+<section class="py-24 overflow-hidden bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-8 mb-16">
+<span class="text-tertiary font-headline font-bold tracking-widest text-xs uppercase mb-4 block">Patient Stories</span>
+<h2 class="font-headline font-extrabold text-5xl text-on-surface tracking-tight">Voices of Trust</h2>
+</div>
+<div class="flex gap-8 animate-scroll hover:[animation-play-state:paused] whitespace-nowrap overflow-hidden py-10">
+<!-- Testimonial 1 -->
+<div class="inline-block w-[450px] p-8 glass-card rounded-[3rem] shadow-lg shrink-0">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 rounded-full clinical-glow flex items-center justify-center text-white">
+<span class="material-symbols-outlined">format_quote</span>
+</div>
+<div>
+<p class="font-bold">Anitha Reddy</p>
+<p class="text-xs text-on-surface-variant">Patient</p>
+</div>
+</div>
+<p class="text-on-surface-variant italic leading-relaxed whitespace-normal">"The care and attention I received at Yash Hospitals were exceptional. The facilities feel like a luxury hotel, and the doctors are truly expert."</p>
+</div>
+<!-- Testimonial 2 -->
+<div class="inline-block w-[450px] p-8 glass-card rounded-[3rem] shadow-lg shrink-0">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 rounded-full clinical-glow flex items-center justify-center text-white">
+<span class="material-symbols-outlined">format_quote</span>
+</div>
+<div>
+<p class="font-bold">Suresh Kumar</p>
+<p class="text-xs text-on-surface-variant">Patient</p>
+</div>
+</div>
+<p class="text-on-surface-variant italic leading-relaxed whitespace-normal">"The eye surgery by Dr. Yashwanth was life-changing. I felt very safe and comfortable throughout the process. Highly recommended."</p>
+</div>
+<!-- Testimonial 3 -->
+<div class="inline-block w-[450px] p-8 glass-card rounded-[3rem] shadow-lg shrink-0">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 rounded-full clinical-glow flex items-center justify-center text-white">
+<span class="material-symbols-outlined">format_quote</span>
+</div>
+<div>
+<p class="font-bold">Priya Sharma</p>
+<p class="text-xs text-on-surface-variant">Patient</p>
+</div>
+</div>
+<p class="text-on-surface-variant italic leading-relaxed whitespace-normal">"Modern facilities combined with a warm, caring touch. Yash Hospitals is a sanctuary for healing. I'm grateful for their support."</p>
+</div>
+</div>
+<style>
+                @keyframes scroll {
+                    from { transform: translateX(0); }
+                    to { transform: translateX(-50%); }
+                }
+                .animate-scroll {
+                    display: flex;
+                    width: 200%;
+                    animation: scroll 40s linear infinite;
+                }
+            </style>
+</section>
+<!-- FACILITIES GRID -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+<div class="space-y-6">
+<div class="w-16 h-16 rounded-3xl bg-white shadow-xl flex items-center justify-center text-primary">
+<span class="material-symbols-outlined scale-150" data-icon="emergency_home">emergency_home</span>
+</div>
+<h3 class="font-headline font-bold text-2xl">24/7 Emergency</h3>
+<p class="text-on-surface-variant text-sm">Round-the-clock emergency services with rapid response teams.</p>
+<div class="flex items-center gap-2 text-primary font-bold">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+                        Always Active
+                        </div>
+</div>
+<div class="space-y-6">
+<div class="w-16 h-16 rounded-3xl bg-white shadow-xl flex items-center justify-center text-primary">
+<span class="material-symbols-outlined scale-150" data-icon="biotech">biotech</span>
+</div>
+<h3 class="font-headline font-bold text-2xl">Advanced Tech</h3>
+<p class="text-on-surface-variant text-sm">Latest diagnostic tools and robotic surgery systems.</p>
+</div>
+<div class="space-y-6">
+<div class="w-16 h-16 rounded-3xl bg-white shadow-xl flex items-center justify-center text-primary">
+<span class="material-symbols-outlined scale-150" data-icon="groups">groups</span>
+</div>
+<h3 class="font-headline font-bold text-2xl">Skilled Nursing</h3>
+<p class="text-on-surface-variant text-sm">Compassionate nursing staff trained in intensive and patient-centric care.</p>
+</div>
+<div class="space-y-6">
+<div class="w-16 h-16 rounded-3xl bg-white shadow-xl flex items-center justify-center text-primary">
+<span class="material-symbols-outlined scale-150" data-icon="volunteer_activism">volunteer_activism</span>
+</div>
+<h3 class="font-headline font-bold text-2xl">Outreach</h3>
+<p class="text-on-surface-variant text-sm">Community-focused health camps and awareness programs.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CONTACT / CTA SECTION -->
+<section class="py-24">
+<div class="max-w-7xl mx-auto px-8">
+<div class="glass-card rounded-[4rem] overflow-hidden shadow-2xl flex flex-col lg:flex-row min-h-[600px]">
+<div class="flex-1 p-12 lg:p-20 space-y-12">
+<div>
+<span class="text-tertiary font-headline font-bold tracking-widest text-xs uppercase mb-4 block">Get In Touch</span>
+<h2 class="font-headline font-extrabold text-5xl text-on-surface tracking-tight mb-8">Ready to Start Your <span class="text-primary">Health Journey?</span></h2>
+</div>
+<div class="space-y-8">
+<div class="flex items-start gap-6">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<h4 class="font-bold text-lg">Hospital Address</h4>
+<p class="text-on-surface-variant">Plot No. 12, Financial District, Gachibowli, Hyderabad, Telangana.</p>
+</div>
+</div>
+<div class="flex items-start gap-6">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">call</span>
+</div>
+<div>
+<h4 class="font-bold text-lg">Contact Info</h4>
+<p class="text-on-surface-variant">+91 98765 43210<br/>contact@yashhospitals.com</p>
+</div>
+</div>
+<div class="flex items-start gap-6">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">schedule</span>
+</div>
+<div>
+<h4 class="font-bold text-lg">Working Hours</h4>
+<p class="text-on-surface-variant">Emergency: 24/7<br/>Outpatient: 9:00 AM - 8:00 PM</p>
+</div>
+</div>
+</div>
+<button class="clinical-glow text-on-primary px-10 py-5 rounded-full font-headline font-bold text-xl shadow-xl hover:translate-x-2 transition-all flex items-center gap-4">
+                            Book Appointment Now <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<div class="flex-1 min-h-[400px] relative">
+<img alt="Location Map" class="absolute inset-0 w-full h-full object-cover" data-alt="high quality aerial map view of an urban financial district area with clean grid streets and modern architecture" data-location="Hyderabad" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKdJjWC1gB81FxCyLsuLoio0SYgbkQiONElJgJwakUvXkGP6MU5did-epvo1CS83O72VbcnsJIfXpZDimfwZ-nXwVtOHk1Yi4E8YJixE0oich9Jl-kEvenfwAy9d3RI07e5XtlPWNtgcajCu3gHafzQECUK5RuWaHyuUPVL9NB9_-nCR1J4kN3DiZGqbOaPmrfSaJbq0VrMwgBQYeViBW-zlDzgtd5csuYMB83_bnt2Sw-vwJtJmCgcpe3nSP0BxdbtH7opAxn5mFF"/>
+<div class="absolute inset-0 bg-primary/10 backdrop-blur-[2px]"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="w-20 h-20 bg-white rounded-full flex items-center justify-center shadow-2xl border-8 border-primary/20">
+<div class="w-4 h-4 bg-primary rounded-full animate-ping"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- STICKY FAB -->
+<button class="fixed bottom-10 right-10 z-[60] clinical-glow text-white p-5 rounded-full shadow-2xl hover:scale-110 transition-transform group">
+<span class="material-symbols-outlined text-4xl">calendar_month</span>
+<span class="absolute right-full mr-4 top-1/2 -translate-y-1/2 bg-on-surface text-white px-4 py-2 rounded-xl text-sm font-bold opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap shadow-xl">Book Now</span>
+</button>
+<!-- Footer -->
+<footer class="w-full py-12 px-8 bg-slate-50 border-t border-slate-100">
+<div class="flex flex-col items-center justify-center space-y-8 max-w-7xl mx-auto">
+<div class="text-lg font-bold text-slate-900">Yash Hospitals</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="text-slate-500 hover:text-cyan-600 font-inter text-sm tracking-wide transition-colors" href="#">Privacy Policy</a>
+<a class="text-slate-500 hover:text-cyan-600 font-inter text-sm tracking-wide transition-colors" href="#">Terms of Service</a>
+<a class="text-slate-500 hover:text-cyan-600 font-inter text-sm tracking-wide transition-colors" href="#">Patient Rights</a>
+<a class="text-slate-500 hover:text-cyan-600 font-inter text-sm tracking-wide transition-colors" href="#">Contact</a>
+</div>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-slate-400 hover:text-primary transition-colors cursor-pointer">public</span>
+<span class="material-symbols-outlined text-slate-400 hover:text-primary transition-colors cursor-pointer">chat</span>
+<span class="material-symbols-outlined text-slate-400 hover:text-primary transition-colors cursor-pointer">share</span>
+</div>
+<div class="text-slate-500 font-inter text-sm tracking-wide">© 2024 Yash Hospitals. The Digital Sanctuary.</div>
+</div>
+</footer>
+</body></html>

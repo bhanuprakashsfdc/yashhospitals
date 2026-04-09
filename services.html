@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;400;600;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-highest": "#aeedf9",
+                    "tertiary-container": "#ff6666",
+                    "surface-container": "#c7f6ff",
+                    "on-error-container": "#93000a",
+                    "secondary-fixed": "#aeedf9",
+                    "on-tertiary-fixed-variant": "#920219",
+                    "on-secondary-fixed": "#001f24",
+                    "primary-fixed": "#9eefff",
+                    "outline": "#6d797c",
+                    "on-secondary": "#ffffff",
+                    "secondary-fixed-dim": "#92d1dc",
+                    "surface-container-lowest": "#ffffff",
+                    "outline-variant": "#bcc9cc",
+                    "error-container": "#ffdad6",
+                    "background": "#edfcff",
+                    "surface-bright": "#edfcff",
+                    "surface": "#edfcff",
+                    "on-tertiary-container": "#69000f",
+                    "surface-container-low": "#dbf9ff",
+                    "on-tertiary-fixed": "#410006",
+                    "on-secondary-fixed-variant": "#004f58",
+                    "on-secondary-container": "#2c6d77",
+                    "primary-fixed-dim": "#5bd7ec",
+                    "on-primary": "#ffffff",
+                    "inverse-surface": "#00363d",
+                    "on-primary-container": "#00373e",
+                    "on-error": "#ffffff",
+                    "inverse-primary": "#5bd7ec",
+                    "surface-container-high": "#b4f3fe",
+                    "on-background": "#001f24",
+                    "on-primary-fixed-variant": "#004e59",
+                    "inverse-on-surface": "#d1f7ff",
+                    "tertiary-fixed": "#ffdad8",
+                    "on-primary-fixed": "#001f24",
+                    "on-surface-variant": "#3d494b",
+                    "tertiary-fixed-dim": "#ffb3af",
+                    "primary": "#006875",
+                    "on-surface": "#001f24",
+                    "tertiary": "#b5242e",
+                    "surface-dim": "#a6e4f0",
+                    "error": "#ba1a1a",
+                    "secondary-container": "#aeedf9",
+                    "primary-container": "#0da8bc",
+                    "on-tertiary": "#ffffff",
+                    "surface-tint": "#006875",
+                    "surface-variant": "#aeedf9",
+                    "secondary": "#256771"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-card {
+            backdrop-filter: blur(20px);
+            background: rgba(255, 255, 255, 0.7);
+            border-top: 1px solid rgba(255, 255, 255, 0.5);
+            box-shadow: 0px 4px 20px rgba(0, 104, 117, 0.04), 0px 20px 40px rgba(0, 0, 0, 0.02);
+            transition: all 0.3s ease;
+        }
+        .glass-card:hover {
+            backdrop-filter: blur(40px);
+            background: rgba(255, 255, 255, 0.9);
+            transform: translateY(-4px);
+        }
+        .clinical-glow-text {
+            background: linear-gradient(135deg, #006875 0%, #0DA8BC 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .clinical-glow-bg {
+            background: linear-gradient(135deg, #006875 0%, #0DA8BC 100%);
+        }
+        body {
+            background-color: #edfcff;
+            color: #001f24;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="font-body selection:bg-primary-container/30">
+<!-- TopNavBar Shell -->
+<header class="fixed top-0 w-full z-50 bg-cyan-50/60 backdrop-blur-xl border-b border-white/20 shadow-xl shadow-cyan-900/5">
+<div class="flex justify-between items-center px-12 h-20 max-w-[1920px] mx-auto">
+<div class="text-2xl font-black bg-gradient-to-r from-cyan-800 to-cyan-500 bg-clip-text text-transparent font-headline tracking-tight">
+                Yash Hospitals
+            </div>
+<nav class="hidden md:flex items-center space-x-10">
+<a class="text-slate-600 hover:text-cyan-500 font-headline font-semibold tracking-tight transition-all duration-300" href="#">Find Doctors</a>
+<a class="text-cyan-600 border-b-2 border-cyan-600 font-headline font-semibold tracking-tight transition-all duration-300" href="#">Services</a>
+<a class="text-slate-600 hover:text-cyan-500 font-headline font-semibold tracking-tight transition-all duration-300" href="#">Patient Guide</a>
+<a class="text-slate-600 hover:text-cyan-500 font-headline font-semibold tracking-tight transition-all duration-300" href="#">Specialties</a>
+</nav>
+<div class="flex items-center space-x-6">
+<button class="clinical-glow-bg text-on-primary px-8 py-3 rounded-full font-headline font-bold text-sm shadow-lg shadow-primary-container/40 active:scale-95 transition-transform">
+                    Book Appointment
+                </button>
+<div class="w-10 h-10 rounded-full bg-surface-container-high overflow-hidden border-2 border-white/50">
+<img alt="User Account" data-alt="close-up portrait of a professional healthcare patient profile avatar with friendly expression on a soft blue background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeoKvoXvYPn12FG7fmi8BLEOCTfNNVgUDohnDpMmDo4mX8RxkqwxA8HF6qkjLMaqmbDupf31f56H42C8pR0Gnzduo-sXrPC0r5P7oY1hnVHqUcXpUtn67GOoqmEOeNeJL2IPUWmfFm6H8u07_qZ7fhCXhujTBr-gMzEQgN2uROLgiswzEs1zNRNqwgulLO45XW79tc10_7xFQ_Z0q_VE8cr7WQ_qmbNUUVGWS3de7HI7LpixubEao6xZOhI0kBLsawWEjGr_rV3R9n"/>
+</div>
+</div>
+</div>
+</header>
+<main class="pt-32 pb-20">
+<!-- Hero Section -->
+<section class="max-w-7xl mx-auto px-12 mb-20 text-center md:text-left">
+<div class="flex flex-col md:flex-row items-center gap-16">
+<div class="flex-1 space-y-6">
+<span class="text-tertiary font-label font-bold tracking-widest uppercase text-xs">Medical Excellence</span>
+<h1 class="text-6xl font-headline font-extrabold text-on-background tracking-tight leading-tight">
+                        A Digital Sanctuary for <br/>
+<span class="clinical-glow-text">Holistic Healing.</span>
+</h1>
+<p class="text-on-surface-variant text-lg max-w-xl leading-relaxed">
+                        We blend high-end technology with human-centered care to provide a comprehensive medical ecosystem designed for your wellbeing.
+                    </p>
+</div>
+<div class="flex-1 relative">
+<div class="absolute -top-10 -left-10 w-64 h-64 bg-primary-container/20 rounded-full blur-3xl"></div>
+<div class="relative rounded-3xl overflow-hidden shadow-2xl">
+<img alt="Modern Hospital Interior" class="w-full h-[450px] object-cover" data-alt="luxury hospital waiting lounge with large glass windows sunlit minimalist furniture and soft teal accent walls architectural photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDU2yUBd10n5NLnjNysSy9KGVOD50-BZap8iNZk1GNn_vhJcDMZOmwErABmOHTw0SohtjDHccMef3y7im6NXHRRNE5lv2o_3IjZmLMKZhQmX-NaP07d1GF8LCGhHKWDYaWqSB6IY7Sz7_mwdvw4oyG_fz6ZvSj0kQ2_HPwsj5nOh6Qr5ZqJBfDvE73lTNZVjUsjzLpBxRktDe6O6dbgt3StiGtlHSZ9bHkP2gau-dw7EJf_yrWdZ6SOFBdVaEuQrNTbQ5kdgx-WHS-"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Grid -->
+<section class="max-w-[1440px] mx-auto px-12">
+<div class="mb-12 flex justify-between items-end">
+<div>
+<h2 class="text-3xl font-headline font-bold text-on-background">Our Specialised Services</h2>
+<p class="text-on-surface-variant mt-2">World-class expertise across all clinical domains</p>
+</div>
+<div class="hidden md:flex gap-4">
+<button class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center hover:bg-white transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<button class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center hover:bg-white transition-colors">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Asymmetric Bento-inspired Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6">
+<!-- Card 1: Ophthalmology -->
+<div class="glass-card p-8 rounded-[2rem] flex flex-col justify-between group">
+<div>
+<div class="w-14 h-14 rounded-2xl bg-cyan-50 flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl" data-icon="visibility">visibility</span>
+</div>
+<h3 class="text-xl font-headline font-bold mb-3">Ophthalmology</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-6">Advanced vision care and surgical procedures for restoring clarity and light.</p>
+</div>
+<a class="inline-flex items-center text-primary font-semibold text-sm group-hover:gap-3 transition-all" href="#">
+                        Learn More <span class="material-symbols-outlined ml-2 text-base">east</span>
+</a>
+</div>
+<!-- Card 2: General Medicine -->
+<div class="glass-card p-8 rounded-[2rem] flex flex-col justify-between group md:col-span-2 bg-gradient-to-br from-white/80 to-cyan-50/40">
+<div class="flex flex-col md:flex-row gap-8">
+<div class="flex-1">
+<div class="w-14 h-14 rounded-2xl bg-primary-container/10 flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined text-3xl" data-icon="stethoscope">stethoscope</span>
+</div>
+<h3 class="text-xl font-headline font-bold mb-3">General Medicine</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Comprehensive internal medicine services focusing on preventive care and long-term health management.</p>
+</div>
+<div class="hidden md:block w-48 h-48 rounded-2xl overflow-hidden">
+<img alt="Medical Consultation" class="w-full h-full object-cover" data-alt="close up of doctor in white coat holding a stethoscope with soft natural lighting in a clean clinic setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvj_WbrdWb-C5f4-5rWEe6HemajGITKRh6OvA6lGde3iGgVRSC3gcLlGIE5XxfD7TZBVqJZHQ2UkREcbdEi-gGffilze-iSaZ3ofMwQQJ3OCXdKjDuFjZpVjtQSRYQ2wopAgYy2NJ655JzSDF9bcL1XOoEdUSs-HHe1Lv1RClwpHidBCDTUlz6wT_UCk1RNLl0T-P5mPPxVv_fvUT16EAMlqBTtoSjN4Jfg2TJt7SB5Mjz093uVDpsYeAcdHcd_7nsV_HJavhO2cjK"/>
+</div>
+</div>
+<a class="mt-8 inline-flex items-center text-primary font-semibold text-sm group-hover:gap-3 transition-all" href="#">
+                        Learn More <span class="material-symbols-outlined ml-2 text-base">east</span>
+</a>
+</div>
+<!-- Card 3: Paediatrics -->
+<div class="glass-card p-8 rounded-[2rem] flex flex-col justify-between group">
+<div>
+<div class="w-14 h-14 rounded-2xl bg-orange-50 flex items-center justify-center text-orange-600 mb-6">
+<span class="material-symbols-outlined text-3xl" data-icon="child_care">child_care</span>
+</div>
+<h3 class="text-xl font-headline font-bold mb-3">Paediatrics</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-6">Compassionate care tailored for infants, children, and adolescents in a kid-friendly environment.</p>
+</div>
+<a class="inline-flex items-center text-primary font-semibold text-sm group-hover:gap-3 transition-all" href="#">
+                        Learn More <span class="material-symbols-outlined ml-2 text-base">east</span>
+</a>
+</div>
+<!-- Card 4: Obstetrics & Gynaecology -->
+<div class="glass-card p-8 rounded-[2rem] flex flex-col justify-between group">
+<div>
+<div class="w-14 h-14 rounded-2xl bg-pink-50 flex items-center justify-center text-pink-600 mb-6">
+<span class="material-symbols-outlined text-3xl" data-icon="pregnant_woman">pregnant_woman</span>
+</div>
+<h3 class="text-xl font-headline font-bold mb-3">Obstetrics &amp; Gynaecology</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-6">Supporting women through every stage of life with advanced maternal and gynecological care.</p>
+</div>
+<a class="inline-flex items-center text-primary font-semibold text-sm group-hover:gap-3 transition-all" href="#">
+                        Learn More <span class="material-symbols-outlined ml-2 text-base">east</span>
+</a>
+</div>
+<!-- Card 5: Fertility Clinic -->
+<div class="glass-card p-8 rounded-[2rem] flex flex-col justify-between group bg-slate-900 text-white border-none">
+<div>
+<div class="w-14 h-14 rounded-2xl bg-white/10 flex items-center justify-center text-primary-fixed mb-6">
+<span class="material-symbols-outlined text-3xl" data-icon="egg_alt">egg_alt</span>
+</div>
+<h3 class="text-xl font-headline font-bold mb-3">Fertility Clinic</h3>
+<p class="text-xs text-slate-400 leading-relaxed mb-6">Cutting-edge reproductive medicine including IVF and counseling to help families grow.</p>
+</div>
+<a class="inline-flex items-center text-primary-fixed font-semibold text-sm group-hover:gap-3 transition-all" href="#">
+                        Learn More <span class="material-symbols-outlined ml-2 text-base">east</span>
+</a>
+</div>
+<!-- Card 6: Fetal Medicine -->
+<div class="glass-card p-8 rounded-[2rem] flex flex-col justify-between group">
+<div>
+<div class="w-14 h-14 rounded-2xl bg-cyan-50 flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined text-3xl" data-icon="pulse">pulse_alert</span>
+</div>
+<h3 class="text-xl font-headline font-bold mb-3">Fetal Medicine</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-6">Specialized care focusing on the diagnosis and treatment of conditions in unborn babies.</p>
+</div>
+<a class="inline-flex items-center text-primary font-semibold text-sm group-hover:gap-3 transition-all" href="#">
+                        Learn More <span class="material-symbols-outlined ml-2 text-base">east</span>
+</a>
+</div>
+<!-- Card 7: General Surgery -->
+<div class="glass-card p-8 rounded-[2rem] flex flex-col justify-between group">
+<div>
+<div class="w-14 h-14 rounded-2xl bg-cyan-50 flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined text-3xl" data-icon="surgical_sterilization">surgical</span>
+</div>
+<h3 class="text-xl font-headline font-bold mb-3">General Surgery</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-6">Minimally invasive and standard surgical procedures by board-certified experts.</p>
+</div>
+<a class="inline-flex items-center text-primary font-semibold text-sm group-hover:gap-3 transition-all" href="#">
+                        Learn More <span class="material-symbols-outlined ml-2 text-base">east</span>
+</a>
+</div>
+<!-- Card 8: Dermatology -->
+<div class="glass-card p-8 rounded-[2rem] flex flex-col justify-between group">
+<div>
+<div class="w-14 h-14 rounded-2xl bg-rose-50 flex items-center justify-center text-rose-600 mb-6">
+<span class="material-symbols-outlined text-3xl" data-icon="dermatology">dermatology</span>
+</div>
+<h3 class="text-xl font-headline font-bold mb-3">Dermatology</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-6">Clinical and aesthetic solutions for all skin, hair, and nail conditions.</p>
+</div>
+<a class="inline-flex items-center text-primary font-semibold text-sm group-hover:gap-3 transition-all" href="#">
+                        Learn More <span class="material-symbols-outlined ml-2 text-base">east</span>
+</a>
+</div>
+<!-- Card 9: Anaesthesia -->
+<div class="glass-card p-8 rounded-[2rem] flex flex-col justify-between group">
+<div>
+<div class="w-14 h-14 rounded-2xl bg-cyan-50 flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined text-3xl" data-icon="monitor_heart">monitor_heart</span>
+</div>
+<h3 class="text-xl font-headline font-bold mb-3">Anaesthesia</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-6">Precision pain management and anesthesia for painless surgical journeys.</p>
+</div>
+<a class="inline-flex items-center text-primary font-semibold text-sm group-hover:gap-3 transition-all" href="#">
+                        Learn More <span class="material-symbols-outlined ml-2 text-base">east</span>
+</a>
+</div>
+<!-- Card 10: Dentistry -->
+<div class="glass-card p-8 rounded-[2rem] flex flex-col justify-between group">
+<div>
+<div class="w-14 h-14 rounded-2xl bg-cyan-50 flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined text-3xl" data-icon="dentistry">dentistry</span>
+</div>
+<h3 class="text-xl font-headline font-bold mb-3">Dentistry</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-6">Modern dental care including cosmetic, restorative, and surgical oral health treatments.</p>
+</div>
+<a class="inline-flex items-center text-primary font-semibold text-sm group-hover:gap-3 transition-all" href="#">
+                        Learn More <span class="material-symbols-outlined ml-2 text-base">east</span>
+</a>
+</div>
+<!-- Card 11: ENT -->
+<div class="glass-card p-8 rounded-[2rem] flex flex-col justify-between group">
+<div>
+<div class="w-14 h-14 rounded-2xl bg-cyan-50 flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined text-3xl" data-icon="earbuds">earbuds</span>
+</div>
+<h3 class="text-xl font-headline font-bold mb-3">ENT</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-6">Otolaryngology services for disorders of the ear, nose, throat, and related structures.</p>
+</div>
+<a class="inline-flex items-center text-primary font-semibold text-sm group-hover:gap-3 transition-all" href="#">
+                        Learn More <span class="material-symbols-outlined ml-2 text-base">east</span>
+</a>
+</div>
+<!-- Card 12: Pulmonology -->
+<div class="glass-card p-8 rounded-[2rem] flex flex-col justify-between group">
+<div>
+<div class="w-14 h-14 rounded-2xl bg-blue-50 flex items-center justify-center text-blue-600 mb-6">
+<span class="material-symbols-outlined text-3xl" data-icon="air">air</span>
+</div>
+<h3 class="text-xl font-headline font-bold mb-3">Pulmonology</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-6">Advanced respiratory care for asthma, COPD, and other complex lung conditions.</p>
+</div>
+<a class="inline-flex items-center text-primary font-semibold text-sm group-hover:gap-3 transition-all" href="#">
+                        Learn More <span class="material-symbols-outlined ml-2 text-base">east</span>
+</a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="bg-slate-50 dark:bg-slate-950 w-full mt-20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 py-16 max-w-7xl mx-auto">
+<div class="col-span-1 md:col-span-1">
+<div class="font-bold text-cyan-900 dark:text-white text-xl mb-4">Yash Hospitals</div>
+<p class="text-slate-400 dark:text-slate-500 font-manrope text-xs tracking-wide leading-relaxed">
+                    © 2024 Yash Hospitals. The Digital Sanctuary for Healing. Crafted for wellness and human-centric care.
+                </p>
+</div>
+<div>
+<h4 class="font-headline font-bold text-cyan-800 dark:text-cyan-200 text-sm mb-6">Care Channels</h4>
+<ul class="space-y-4">
+<li><a class="text-slate-400 hover:text-cyan-500 transition-colors text-xs font-manrope tracking-wide" href="#">Find Doctors</a></li>
+<li><a class="text-slate-400 hover:text-cyan-500 transition-colors text-xs font-manrope tracking-wide" href="#">Emergency Care</a></li>
+<li><a class="text-slate-400 hover:text-cyan-500 transition-colors text-xs font-manrope tracking-wide" href="#">Book Lab Test</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline font-bold text-cyan-800 dark:text-cyan-200 text-sm mb-6">Governance</h4>
+<ul class="space-y-4">
+<li><a class="text-slate-400 hover:text-cyan-500 transition-colors text-xs font-manrope tracking-wide" href="#">Privacy Policy</a></li>
+<li><a class="text-slate-400 hover:text-cyan-500 transition-colors text-xs font-manrope tracking-wide" href="#">Medical Disclaimer</a></li>
+<li><a class="text-slate-400 hover:text-cyan-500 transition-colors text-xs font-manrope tracking-wide" href="#">Patient Rights</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline font-bold text-cyan-800 dark:text-cyan-200 text-sm mb-6">Connect</h4>
+<ul class="space-y-4">
+<li><a class="text-slate-400 hover:text-cyan-500 transition-colors text-xs font-manrope tracking-wide" href="#">Contact Support</a></li>
+<li><a class="text-slate-400 hover:text-cyan-500 transition-colors text-xs font-manrope tracking-wide" href="#">Careers</a></li>
+<li><a class="text-slate-400 hover:text-cyan-500 transition-colors text-xs font-manrope tracking-wide" href="#">Our Locations</a></li>
+</ul>
+</div>
+</div>
+</footer>
+</body></html>
